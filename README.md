@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0001-two-sum) |
+| [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -16,5 +17,10 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
