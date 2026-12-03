@@ -31,4 +31,5 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0125-valid-palindrome) |
+| [3110-score-of-a-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/3110-score-of-a-string) |
 <!---LeetCode Topics End-->
