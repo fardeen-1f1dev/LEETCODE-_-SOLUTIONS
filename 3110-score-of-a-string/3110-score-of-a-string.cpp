@@ -6,7 +6,7 @@ public:
        
         for (int i = 0 ; i < n - 1 ; i++){
              ans +=  abs(s[i] - s[i + 1]) ;
-
+         // also we can use terrnairy operator : ? -- ye walaa toh usee bhi ho jaayega 
 
         //  if (s[i] > s[i+1]){    YE KR SKTA HO BUT BETEER IS TO USE ABS ABSLOUTE 
                                                                 //FUNCTION...
