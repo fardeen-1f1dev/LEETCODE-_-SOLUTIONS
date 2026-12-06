@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,11 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0344-reverse-string) |
 | [3110-score-of-a-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/3110-score-of-a-string) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
