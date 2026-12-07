@@ -14,10 +14,12 @@
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
 ## Matrix
@@ -40,4 +42,8 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
