@@ -13,12 +13,12 @@ public:
             int count = j - i ; // repetation koi '' kitna baar hua count kia 
              if (count > 1 ){ 
             string cnt_str = to_string(count) ; // ek string bnaya usme jo count 1 se zdaa ha usee int to stirng convert krke rkhaa (12 = '1' '2')
-             for(char c : cnt_str){ //each eleemt in converted string 
-                chars[idx++] = c ; //push back kia 
+             for (int k = 0; k < cnt_str.size(); k++) {
+               chars[idx++] = cnt_str[k]; //push back kia 
              }
             }
              i = j ; // phla vo charector fir uska repated number hua firse loop chalaa and repeat hua 
         }
-        return idx ;
+        return idx ; // leetcode aapke new compressed vector ka size maag rha so  
     }
 };
