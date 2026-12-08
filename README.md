@@ -31,12 +31,14 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0443-string-compression) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0443-string-compression) |
 | [3110-score-of-a-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/3110-score-of-a-string) |
 ## Sorting
 |  |
