@@ -1,33 +1,28 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        
         int n = s.size() ;
-         string ans = "";
+        string ans ="" ;
         int i = 0 , j = 0 ;
         while (j < n){
-            if(s[j] ==' ' && s[i] ==' ' ){
-            i++ ;
-            j++ ;
-            }
-            while (s[j] !=' ' && j < n) j++ ;
-            reverse(s.begin() + i , s.begin() + j) ;
-            if (!ans.empty()) {
-                ans += ' ';
-            }
-             ans += s.substr(i , j - i) ;
-            i = j ;
-             while ( j < n && s[j] ==' ' && s[i] ==' '  ){
+            while ( j < n && s[i] ==' ' && s[j] ==' '){
                 i++ ;
                 j++ ;
-             } 
-        }
-          reverse(ans.begin() , ans.end());
-          return ans ;
             
+            }
+             if (j == n) break;
+             while (j < n && s[j] !=' ') j++ ;
+            reverse (s.begin() + i , s.begin()+j) ;
+             
+             if(!ans.empty()){
+                ans +=' ' ;
+            }
+            ans += s.substr(i , j - i) ;
+           
+            i = j ; 
 
-        
-        
-        
+        }
+         reverse(ans.begin() , ans.end()) ;
+         return ans ;
     }
 };
