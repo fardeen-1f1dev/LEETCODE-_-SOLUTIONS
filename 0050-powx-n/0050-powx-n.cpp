@@ -1,31 +1,16 @@
 class Solution {
 public:
-    double myPow(double x, int n) {
-        long long a = n ;
-        if(a==0) return 1.0 ;
-        double ans ;
-        if ( a < 0 ){
-            if (a % 2 == 0){
-            ans = myPow( x * x ,  a / 2);
-             return ans ;
-            }
-            else if (a % 2 != 0){
-            ans = 1/x *   myPow( x* x ,  a / 2);
-             return ans ;
-        }
-            
-        }
-        else if (n > 0) {
-             if (a % 2 == 0){
-            ans =  myPow(x *  x, a /2);
-
-            }
-             else if (a % 2 != 0)
-             ans = x *  myPow(x *  x, a /2);
-             
-
-        }
-        return ans ;
+double power(double x, long long n) {
+        if (n == 0) return 1.0 ;
+        double p = power(x , n / 2 ) ;
+        return (n % 2 == 0) ? p * p : p * p * x ;
         
+    }
+    double myPow(double x, int n) {
+         bool flag = (n >= 0 ) ; 
+         long long n2 = n ; 
+        double ans = power(x , abs(n2)) ;
+        if (flag == false) ans = 1/ans ;
+        return ans ;
     }
 };
