@@ -17,6 +17,7 @@
 | [0050-powx-n](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
+| [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -55,4 +56,13 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
