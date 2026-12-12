@@ -5,6 +5,6 @@ public:
      int ans  = 0 ;
      ans   =   fib (n-1) + fib (n - 2)   ;
      return ans ;
-        
+        // sbse bekar ha dp time  improve hoga ye codeeee chiii  tc - 2 power n hai 
     }
 };
