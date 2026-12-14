@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@
 | [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Matrix
 |  |
 | ------- |
@@ -65,4 +67,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
