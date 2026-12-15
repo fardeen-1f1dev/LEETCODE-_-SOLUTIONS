@@ -11,7 +11,7 @@
         //     }
         //     else if (a % 2 != 0){
         //      return 1/x *   myPow( x* x ,  a / 2);
-            
+            //ok
         // }
             
         // }
