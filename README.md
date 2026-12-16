@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Hash Table
 |  |
@@ -71,4 +72,12 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
