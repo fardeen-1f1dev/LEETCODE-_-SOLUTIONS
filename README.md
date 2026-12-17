@@ -41,6 +41,7 @@
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0242-valid-anagram) |
@@ -63,6 +64,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -75,9 +77,14 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
