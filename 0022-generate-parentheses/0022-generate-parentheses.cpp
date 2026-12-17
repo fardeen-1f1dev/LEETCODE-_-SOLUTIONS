@@ -8,7 +8,7 @@ public:
          if (opening < n ) parentheses (s + "(" , opening + 1, closeing , n , ans);
          //
          if (closeing < opening ) parentheses (s +")" , opening , closeing + 1 , n ,ans);
-    //    
+    //  back tracking se or best hogaa and ye except dono baar kr sktee ha empty string bnayaa and fir add kiaa hmesaa closing >= opening hoga dhyaan rkhaa   
 
     }
 
