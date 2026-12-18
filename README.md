@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Hash Table
 |  |
@@ -26,6 +27,7 @@
 | [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Matrix
 |  |
@@ -87,4 +89,28 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0022-generate-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
