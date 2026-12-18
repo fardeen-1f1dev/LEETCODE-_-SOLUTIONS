@@ -25,7 +25,7 @@ public:
                 arr[k++] = b[j++];
             }
         }
-        while (i < a.size()) arr[k++] = a[i++];
+        while (i  < a.size()) arr[k++] = a[i++];
         while (j < b.size()) arr[k++] = b[j++];
     }
 
