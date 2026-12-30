@@ -22,6 +22,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0231-power-of-two) |
 | [0441-arranging-coins](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/1922-count-good-numbers) |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
@@ -90,6 +92,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/fardeen-1f1dev/LEETCODE-_-SOLUTIONS/tree/master/0231-power-of-two) |
 ## Bracket Sequences
 |  |
 | ------- |
